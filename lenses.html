@@ -552,7 +552,8 @@ function render(){
     // where the stock has no high-stats record (no history) or no price.
     const hs=HIST?HIST[sym]:null;
     const ph=(hs&&hs.ath&&REAL&&REAL[sym])?REAL[sym].p/hs.ath*100:null;
-    return {sym:sym,pct:r.pct,dots:r.dots,g:g,r:rd,rk:rec?rec.rank:null,score:rec?rec.score:null,q:rec?rec.q:null,v:rec?rec.v:null,m:rec?rec.m:null,s:rec?rec.s:null,an:av,ph:ph};
+    const need=(hs&&hs.ath&&REAL&&REAL[sym])?Math.max(0,hs.ath/REAL[sym].p*100-100):null;
+    return {sym:sym,pct:r.pct,dots:r.dots,g:g,r:rd,rk:rec?rec.rank:null,score:rec?rec.score:null,q:rec?rec.q:null,v:rec?rec.v:null,m:rec?rec.m:null,s:rec?rec.s:null,an:av,ph:ph,need:need};
   }).sort(function(a,b){return b.pct-a.pct||(a.sym<b.sym?-1:1);});
   FULL_ROWS=full;
   // Lens sort: green count desc, then red count asc, then today's return desc.
@@ -570,15 +571,17 @@ function render(){
     if(bu===null) return -1;
     return bu-au||b.pct-a.pct||(a.sym<b.sym?-1:1);
   };
-  // % of high sort (v22): current price as % of the 10y ATH close,
-  // highest first. Stocks with no % of high (no history / no price)
-  // sort last, keeping day-% order among themselves.
+  // % of high sort (v22): % NEEDED to reach the 10y ATH close,
+  // descending — biggest gap first. Same order as % of high ascending:
+  // a stock at its high needs 0% and goes last (CUPID), the furthest
+  // below its high goes first (AQYLON). Stocks with no high data sort
+  // last, keeping day-% order among themselves.
   const highCmp=function(a,b){
-    const ap=a.ph, bp=b.ph;
-    if(ap===null&&bp===null) return b.pct-a.pct||(a.sym<b.sym?-1:1);
-    if(ap===null) return 1;
-    if(bp===null) return -1;
-    return bp-ap||b.pct-a.pct||(a.sym<b.sym?-1:1);
+    const an=a.need, bn=b.need;
+    if(an===null&&bn===null) return b.pct-a.pct||(a.sym<b.sym?-1:1);
+    if(an===null) return 1;
+    if(bn===null) return -1;
+    return bn-an||b.pct-a.pct||(a.sym<b.sym?-1:1);
   };
   const disp=ANALYST_MODE?full.slice().sort(analystCmp):HIGH_MODE?full.slice().sort(highCmp):RANK_MODE?full.slice().sort(rankCmp):LENS_MODE?full.slice().sort(lensCmp):AZ_MODE?full.slice().sort(function(a,b){return a.sym<b.sym?-1:1;}):full;
   // The dot filter applies in every mode (v19 — dots are always shown).
@@ -591,7 +594,7 @@ function render(){
   LAST_FALLBACK=fallback; LAST_COUNT=SYMS.length;
   // Settings legend describes the active sort.
   document.getElementById("orderLine").innerHTML=HIGH_MODE?
-    'Top-left = <b>highest % of high</b> · Bottom-right = <b>lowest % of high</b> (stocks with no high data last)':
+    'Top-left = <b>biggest % needed to reach high</b> · Bottom-right = <b>closest to high</b> (stocks with no high data last)':
     RANK_MODE?
     'Top-left = <b>#1 rank</b> · Bottom-right = <b>lowest rank</b>':
     ANALYST_MODE?
@@ -627,9 +630,9 @@ function render(){
     // (then fewest reds, then average return); A–Z is alphabetical;
     // default is average return desc.
     const avgScore=function(g){ const s=g.map(function(r){return r.score;}).filter(function(x){return x!==null;}); return s.length?s.reduce(function(t,x){return t+x;},0)/s.length:0; };
-    const avgPh=function(g){ const s=g.map(function(r){return r.ph;}).filter(function(x){return x!==null;}); return s.length?s.reduce(function(t,x){return t+x;},0)/s.length:0; };
+    const avgNeed=function(g){ const s=g.map(function(r){return r.need;}).filter(function(x){return x!==null;}); return s.length?s.reduce(function(t,x){return t+x;},0)/s.length:0; };
     const order=Object.keys(groups).sort(function(a,b){
-      if(HIGH_MODE) return avgPh(groups[b])-avgPh(groups[a])||avg(groups[b])-avg(groups[a]);
+      if(HIGH_MODE) return avgNeed(groups[b])-avgNeed(groups[a])||avg(groups[b])-avg(groups[a]);
       if(RANK_MODE) return avgScore(groups[b])-avgScore(groups[a])||avg(groups[b])-avg(groups[a]);
       if(LENS_MODE) return avgG(groups[b])-avgG(groups[a])||avgR(groups[a])-avgR(groups[b])||avg(groups[b])-avg(groups[a]);
       return AZ_MODE?(a<b?-1:1):avg(groups[b])-avg(groups[a]);
@@ -832,7 +835,7 @@ function highHtml(sym){
     return h+'<div class="dim">No 10-year price history for this stock yet.</div></div>';
   }
   const pct=price/hs.ath*100;
-  const need=hs.ath/price*100-100;
+  const need=Math.max(0,hs.ath/price*100-100);
   if(hs.sameDate&&hs.samePrice!==null&&hs.samePrice!==undefined){
     h+='<div>• Same price as: '+fmtDate(hs.sameDate)+' (₹'+fmtINR(hs.samePrice)+')</div>';
     h+='<div>• '+fmtDur(hs.sameDate)+'</div>';
@@ -841,12 +844,9 @@ function highHtml(sym){
   }
   h+='<div>• All-time high: ₹'+fmtINR(hs.ath)+' on '+fmtDate(hs.athDate)+'</div>';
   h+='<div>• '+fmtDur(hs.athDate)+'</div>';
-  if(need<=0){
-    h+='<div>• At a new high — above its 10y high of ₹'+fmtINR(hs.ath)+'</div>';
-  } else {
-    h+='<div>• Current is '+pct.toFixed(1)+'% of high</div>';
-    h+='<div>• Needs '+need.toFixed(1)+'% to go there</div>';
-  }
+  // Always all six lines, even at the high (100.0% / 0.0%) — never five.
+  h+='<div>• Current is '+pct.toFixed(1)+'% of high</div>';
+  h+='<div>• Needs '+need.toFixed(1)+'% to go there</div>';
   h+='</div>';
   return h;
 }
@@ -991,9 +991,10 @@ document.getElementById("analystToggleHdr").onclick=function(){
   this.classList.toggle("on",ANALYST_MODE);
   render();
 };
-// % of high pill (v22): sorts by current price as % of the 10y ATH
-// close (highest first; no-high-data stocks last). The tile shows no
-// new line — the pill only changes the order, like the other sorts.
+// % of high pill (v22): sorts by % needed to reach the 10y ATH close
+// (descending; at-the-high stocks like CUPID need 0% and go last).
+// The tile shows no new line — the pill only changes the order, like
+// the other sorts.
 document.getElementById("highToggleHdr").onclick=function(){
   HIGH_MODE=!HIGH_MODE;
   if(HIGH_MODE){ LENS_MODE=false; AZ_MODE=false; RANK_MODE=false; ANALYST_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); }
