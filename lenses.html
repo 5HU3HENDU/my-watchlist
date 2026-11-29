@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Lenses">
 <title>Investor lenses — Nifty 500 &amp; My watchlist</title>
-<!-- my-watchlist-lenses-v21 -->
+<!-- my-watchlist-lenses-v22 -->
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
@@ -151,6 +151,7 @@
   <button class="sectgl hdr" id="lensToggleHdr">Lenses</button>
   <button class="sectgl hdr" id="rankToggleHdr">Rank</button>
   <button class="sectgl hdr" id="analystToggleHdr">Analysts View</button>
+  <button class="sectgl hdr" id="highToggleHdr">% of high</button>
   <button class="gear" id="gearBtn" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg><span class="fdot"></span></button>
 </header>
 <div id="macroLine"></div>
@@ -171,6 +172,7 @@
   <div id="stLens"></div>
   <div class="srow" id="stRank"></div>
   <div class="srow" id="stAnalysts"></div>
+  <div class="srow" id="stHigh"></div>
   <div class="srow" id="stIndices"></div>
   <div class="srow dim" style="font-size:12px">Data as of <span id="stAsof">—</span></div>
   <div class="srow"><a id="stGf" href="#" target="_blank" rel="noopener" style="color:#fbbf24;font-weight:700;text-decoration:none">Google Finance ↗</a></div>
@@ -208,6 +210,7 @@ let LENS_WL=null, LENS_N500=null;
 let RANK_WL=null, RANK_N500=null;
 let FUND=null, FUND_ASOF="", WP=null, RUPEE=null, PLEDGE=null;
 let ANALYSTS=null, BROKER=null, DELIVERY=null, SENTIMENT=null, MACRO=null;
+let HIST=null, HIST_ASOF="";
 let LENS_ASOF="", LENS_SESSION="";
 const ORDER=["Berkshire","Burry","Axelrod","Jhunjhunwala","Lynch","Marks","Druckenmiller"];
 const LENS_SHORT={Berkshire:"BUF",Burry:"BRY",Axelrod:"AXL",Jhunjhunwala:"RJ",Lynch:"LYN",Marks:"MRK",Druckenmiller:"DRU"};
@@ -220,9 +223,22 @@ let AZ_MODE=false;
 let LENS_MODE=false;
 let RANK_MODE=false;
 let ANALYST_MODE=false;
+let HIGH_MODE=false;
 let TAB="wl"; // "wl" (default) or "n500"
 let FULL_ROWS=[]; // rows of the active tab, in default (return) order
 function fmtINR(n){return n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});}
+const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function fmtDate(iso){ const p=iso.split("-"); return (+p[2])+" "+MONTHS[+p[1]-1]+" "+p[0]; }
+function fmtDur(iso){
+  // "6y 2m ago" / "9m 8d ago" / "12d ago" — from the ISO date to today.
+  const d=new Date(iso+"T00:00:00");
+  const now=new Date(); now.setHours(0,0,0,0);
+  const days=Math.max(0,Math.round((now-d)/86400000));
+  const y=Math.floor(days/365), m=Math.floor((days%365)/30), dd=(days%365)%30;
+  if(y>0) return y+"y "+m+"m ago";
+  if(m>0) return m+"m "+dd+"d ago";
+  return days+"d ago";
+}
 function nextUpdateStr(){
   const ist=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Kolkata"}));
   const days=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
@@ -312,6 +328,22 @@ async function loadAnalysts(){
     if(!r.ok) return;
     const j=await r.json();
     if(j&&j.stocks){ ANALYSTS=j.stocks; }
+  }catch(e){}
+}
+async function loadHighStats(){
+  // Price-vs-high stats (high-stats.json, weekly Saturday fetch):
+  // ATH close + date and oldest ±2% same-price date per stock, 10y
+  // daily closes. Missing file -> HIST stays null and the popup
+  // section + % of high sort degrade to "not available" rather than
+  // breaking the page.
+  try{
+    const ctrl=new AbortController();
+    const timer=setTimeout(function(){ctrl.abort();},8000);
+    const r=await fetch("high-stats.json",{signal:ctrl.signal});
+    clearTimeout(timer);
+    if(!r.ok) return;
+    const j=await r.json();
+    if(j&&j.stocks){ HIST=j.stocks; HIST_ASOF=j.fetchedAtIST||""; }
   }catch(e){}
 }
 async function loadBrokerCalls(){
@@ -516,7 +548,11 @@ function render(){
     // analysts.json (Yahoo consensus). Missing file or no record ->
     // no coverage (the tile says so, never a made-up number).
     const av=(typeof LensLogic!=="undefined"&&LensLogic.analystView&&ANALYSTS)?LensLogic.analystView(ANALYSTS[sym]||null):null;
-    return {sym:sym,pct:r.pct,dots:r.dots,g:g,r:rd,rk:rec?rec.rank:null,score:rec?rec.score:null,q:rec?rec.q:null,v:rec?rec.v:null,m:rec?rec.m:null,s:rec?rec.s:null,an:av};
+    // % of high (v22): live price vs the stored 10y ATH close. Null
+    // where the stock has no high-stats record (no history) or no price.
+    const hs=HIST?HIST[sym]:null;
+    const ph=(hs&&hs.ath&&REAL&&REAL[sym])?REAL[sym].p/hs.ath*100:null;
+    return {sym:sym,pct:r.pct,dots:r.dots,g:g,r:rd,rk:rec?rec.rank:null,score:rec?rec.score:null,q:rec?rec.q:null,v:rec?rec.v:null,m:rec?rec.m:null,s:rec?rec.s:null,an:av,ph:ph};
   }).sort(function(a,b){return b.pct-a.pct||(a.sym<b.sym?-1:1);});
   FULL_ROWS=full;
   // Lens sort: green count desc, then red count asc, then today's return desc.
@@ -534,7 +570,17 @@ function render(){
     if(bu===null) return -1;
     return bu-au||b.pct-a.pct||(a.sym<b.sym?-1:1);
   };
-  const disp=ANALYST_MODE?full.slice().sort(analystCmp):RANK_MODE?full.slice().sort(rankCmp):LENS_MODE?full.slice().sort(lensCmp):AZ_MODE?full.slice().sort(function(a,b){return a.sym<b.sym?-1:1;}):full;
+  // % of high sort (v22): current price as % of the 10y ATH close,
+  // highest first. Stocks with no % of high (no history / no price)
+  // sort last, keeping day-% order among themselves.
+  const highCmp=function(a,b){
+    const ap=a.ph, bp=b.ph;
+    if(ap===null&&bp===null) return b.pct-a.pct||(a.sym<b.sym?-1:1);
+    if(ap===null) return 1;
+    if(bp===null) return -1;
+    return bp-ap||b.pct-a.pct||(a.sym<b.sym?-1:1);
+  };
+  const disp=ANALYST_MODE?full.slice().sort(analystCmp):HIGH_MODE?full.slice().sort(highCmp):RANK_MODE?full.slice().sort(rankCmp):LENS_MODE?full.slice().sort(lensCmp):AZ_MODE?full.slice().sort(function(a,b){return a.sym<b.sym?-1:1;}):full;
   // The dot filter applies in every mode (v19 — dots are always shown).
   const rows=disp.filter(function(r){
     return FILTER.every(function(f,i){
@@ -544,7 +590,9 @@ function render(){
   });
   LAST_FALLBACK=fallback; LAST_COUNT=SYMS.length;
   // Settings legend describes the active sort.
-  document.getElementById("orderLine").innerHTML=RANK_MODE?
+  document.getElementById("orderLine").innerHTML=HIGH_MODE?
+    'Top-left = <b>highest % of high</b> · Bottom-right = <b>lowest % of high</b> (stocks with no high data last)':
+    RANK_MODE?
     'Top-left = <b>#1 rank</b> · Bottom-right = <b>lowest rank</b>':
     ANALYST_MODE?
     'Top-left = <b>highest upside</b> · Bottom-right = <b>lowest upside</b> (stocks with no upside last)':
@@ -579,7 +627,9 @@ function render(){
     // (then fewest reds, then average return); A–Z is alphabetical;
     // default is average return desc.
     const avgScore=function(g){ const s=g.map(function(r){return r.score;}).filter(function(x){return x!==null;}); return s.length?s.reduce(function(t,x){return t+x;},0)/s.length:0; };
+    const avgPh=function(g){ const s=g.map(function(r){return r.ph;}).filter(function(x){return x!==null;}); return s.length?s.reduce(function(t,x){return t+x;},0)/s.length:0; };
     const order=Object.keys(groups).sort(function(a,b){
+      if(HIGH_MODE) return avgPh(groups[b])-avgPh(groups[a])||avg(groups[b])-avg(groups[a]);
       if(RANK_MODE) return avgScore(groups[b])-avgScore(groups[a])||avg(groups[b])-avg(groups[a]);
       if(LENS_MODE) return avgG(groups[b])-avgG(groups[a])||avgR(groups[a])-avgR(groups[b])||avg(groups[b])-avg(groups[a]);
       return AZ_MODE?(a<b?-1:1):avg(groups[b])-avg(groups[a]);
@@ -623,6 +673,7 @@ function openStock(sym){
   document.getElementById("stLens").innerHTML=lensHtml(sym);
   document.getElementById("stRank").innerHTML=rankHtml(sym);
   document.getElementById("stAnalysts").innerHTML=analystHtml(sym);
+  document.getElementById("stHigh").innerHTML=highHtml(sym);
   const pills=SUB.filter(function(t){return t.list.indexOf(sym)>=0;}).map(function(t){return t.label;});
   if(WL_SYMS.indexOf(sym)>=0) pills.push("My watchlist");
   document.getElementById("stIndices").innerHTML=pills.map(function(p){return '<span class="pill">'+p+'</span>';}).join("");
@@ -768,6 +819,37 @@ function analystHtml(sym){
   h+='</div>';
   return h;
 }
+function highHtml(sym){
+  // Price vs all-time high (v22): the six data points — same price as
+  // (oldest date within ±2% of the session close, 10y daily closes),
+  // all-time high (10y window), current as % of high, % needed to get
+  // there. % of high / % needed use the LIVE price, so they stay current
+  // between weekly refreshes; the stored dates are as-of the stats file.
+  const hs=HIST?HIST[sym]:null;
+  const price=(REAL&&REAL[sym])?REAL[sym].p:null;
+  let h='<div style="border-top:1px solid #374151;padding-top:10px;margin-top:10px"><div style="font-weight:800;margin-bottom:2px">Price vs all-time high <span class="dim" style="font-weight:400">— 10y daily closes, as of '+(HIST_ASOF||"—")+'</span></div>';
+  if(!hs||!hs.ath||price===null){
+    return h+'<div class="dim">No 10-year price history for this stock yet.</div></div>';
+  }
+  const pct=price/hs.ath*100;
+  const need=hs.ath/price*100-100;
+  if(hs.sameDate&&hs.samePrice!==null&&hs.samePrice!==undefined){
+    h+='<div>• Same price as: '+fmtDate(hs.sameDate)+' (₹'+fmtINR(hs.samePrice)+')</div>';
+    h+='<div>• '+fmtDur(hs.sameDate)+'</div>';
+  } else {
+    h+='<div>• Same price as: no match in the last 10 years</div>';
+  }
+  h+='<div>• All-time high: ₹'+fmtINR(hs.ath)+' on '+fmtDate(hs.athDate)+'</div>';
+  h+='<div>• '+fmtDur(hs.athDate)+'</div>';
+  if(need<=0){
+    h+='<div>• At a new high — above its 10y high of ₹'+fmtINR(hs.ath)+'</div>';
+  } else {
+    h+='<div>• Current is '+pct.toFixed(1)+'% of high</div>';
+    h+='<div>• Needs '+need.toFixed(1)+'% to go there</div>';
+  }
+  h+='</div>';
+  return h;
+}
 function openUnlisted(name){
   document.getElementById("unName").textContent=name;
   document.getElementById("unSub").textContent="Not listed yet — no market data";
@@ -878,7 +960,7 @@ document.getElementById("sectorToggleHdr").onclick=function(){
 };
 document.getElementById("azToggleHdr").onclick=function(){
   AZ_MODE=!AZ_MODE;
-  if(AZ_MODE){ LENS_MODE=false; RANK_MODE=false; ANALYST_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); }
+  if(AZ_MODE){ LENS_MODE=false; RANK_MODE=false; ANALYST_MODE=false; HIGH_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); document.getElementById("highToggleHdr").classList.remove("on"); }
   this.classList.toggle("on",AZ_MODE);
   render();
 };
@@ -888,7 +970,7 @@ document.getElementById("azToggleHdr").onclick=function(){
 // pill again returns to the default return sort. No flip to worst-first.
 document.getElementById("lensToggleHdr").onclick=function(){
   LENS_MODE=!LENS_MODE;
-  if(LENS_MODE){ AZ_MODE=false; RANK_MODE=false; ANALYST_MODE=false; document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); }
+  if(LENS_MODE){ AZ_MODE=false; RANK_MODE=false; ANALYST_MODE=false; HIGH_MODE=false; document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); document.getElementById("highToggleHdr").classList.remove("on"); }
   this.classList.toggle("on",LENS_MODE);
   render();
 };
@@ -896,7 +978,7 @@ document.getElementById("lensToggleHdr").onclick=function(){
 // shows the rank row — the pill only changes the order.
 document.getElementById("rankToggleHdr").onclick=function(){
   RANK_MODE=!RANK_MODE;
-  if(RANK_MODE){ LENS_MODE=false; AZ_MODE=false; ANALYST_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); }
+  if(RANK_MODE){ LENS_MODE=false; AZ_MODE=false; ANALYST_MODE=false; HIGH_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); document.getElementById("highToggleHdr").classList.remove("on"); }
   this.classList.toggle("on",RANK_MODE);
   render();
 };
@@ -905,8 +987,17 @@ document.getElementById("rankToggleHdr").onclick=function(){
 // only changes the order.
 document.getElementById("analystToggleHdr").onclick=function(){
   ANALYST_MODE=!ANALYST_MODE;
-  if(ANALYST_MODE){ LENS_MODE=false; AZ_MODE=false; RANK_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); }
+  if(ANALYST_MODE){ LENS_MODE=false; AZ_MODE=false; RANK_MODE=false; HIGH_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("highToggleHdr").classList.remove("on"); }
   this.classList.toggle("on",ANALYST_MODE);
+  render();
+};
+// % of high pill (v22): sorts by current price as % of the 10y ATH
+// close (highest first; no-high-data stocks last). The tile shows no
+// new line — the pill only changes the order, like the other sorts.
+document.getElementById("highToggleHdr").onclick=function(){
+  HIGH_MODE=!HIGH_MODE;
+  if(HIGH_MODE){ LENS_MODE=false; AZ_MODE=false; RANK_MODE=false; ANALYST_MODE=false; document.getElementById("lensToggleHdr").classList.remove("on"); document.getElementById("azToggleHdr").classList.remove("on"); document.getElementById("rankToggleHdr").classList.remove("on"); document.getElementById("analystToggleHdr").classList.remove("on"); }
+  this.classList.toggle("on",HIGH_MODE);
   render();
 };
 // Tabs: Nifty 500 vs My watchlist (default). The lens dot filter resets
@@ -926,7 +1017,7 @@ overlay.addEventListener("click",function(e){ if(e.target===overlay) closeAll();
 stockOverlay.addEventListener("click",function(e){ if(e.target===stockOverlay) closeAll(); });
 unlistedOverlay.addEventListener("click",function(e){ if(e.target===unlistedOverlay) closeAll(); });
 document.addEventListener("keydown",function(e){ if(e.key==="Escape"){ closeAll(); } });
-Promise.all([loadReal(),loadFundamentals(),loadWeeklyPrices(),loadPledging(),loadAnalysts(),loadBrokerCalls(),loadDelivery(),loadSentiment(),loadMacro()]).then(function(){ computeLenses(); buildFilterUI(); render(); });
+Promise.all([loadReal(),loadFundamentals(),loadWeeklyPrices(),loadPledging(),loadAnalysts(),loadBrokerCalls(),loadDelivery(),loadSentiment(),loadMacro(),loadHighStats()]).then(function(){ computeLenses(); buildFilterUI(); render(); });
 </script>
 <script>
 if ('serviceWorker' in navigator) {
