@@ -2,7 +2,7 @@
  "version": 2,
  "fetchedAtIST": "28 Nov, 09:12 am",
  "source": "screener.in (company pages, no login)",
- "note": "Weekly fetch. mcap in ₹ Cr. Growth figures are compounded % (10y/5y/3y). v0.2: borrowNow/borrow3yAgo/debtEquity from the annual balance sheet (latest annual column — March for most, December for some), qProfit = quarterly Net Profit series, fiiNow/fiiYearAgo = quarterly FII %.",
+ "note": "Weekly fetch. mcap in \u20b9 Cr. Growth figures are compounded % (10y/5y/3y). v0.2: borrowNow/borrow3yAgo/debtEquity from the annual balance sheet (latest annual column \u2014 March for most, December for some), qProfit = quarterly Net Profit series, fiiNow/fiiYearAgo = quarterly FII %.",
  "stocks": {
   "360ONE": {
    "sym": "360ONE",
@@ -46414,6 +46414,72 @@
    ],
    "fiiNow": 3.57,
    "fiiYearAgo": 3.43,
+   "fiiLatestQ": "Sep 2026"
+  },
+  "AMAGI": {
+   "sym": "AMAGI",
+   "slug": "AMAGI",
+   "name": "Amagi Media Labs Ltd",
+   "pe": 114,
+   "pb": null,
+   "bookValue": 79.6,
+   "roce": 2.82,
+   "roe": 4.46,
+   "mcap": 12888,
+   "price": 586,
+   "high52": 727,
+   "low52": 310,
+   "divYield": 0,
+   "sales10": null,
+   "sales5": 39,
+   "sales3": 44,
+   "profit10": null,
+   "profit5": 18,
+   "profit3": 28,
+   "priceCagr10": null,
+   "priceCagr5": null,
+   "priceCagr3": null,
+   "promoter": 14.66,
+   "basis": "consolidated",
+   "borrowNow": 19,
+   "borrow3yAgo": 0,
+   "debtEquity": 0.011656441717791411,
+   "qProfit": [
+    {
+     "q": "Dec 2024",
+     "v": -10
+    },
+    {
+     "q": "Mar 2025",
+     "v": -21
+    },
+    {
+     "q": "Jun 2025",
+     "v": -6
+    },
+    {
+     "q": "Sep 2025",
+     "v": -7
+    },
+    {
+     "q": "Dec 2025",
+     "v": 19
+    },
+    {
+     "q": "Mar 2026",
+     "v": 20
+    },
+    {
+     "q": "Jun 2026",
+     "v": 23
+    },
+    {
+     "q": "Sep 2026",
+     "v": 51
+    }
+   ],
+   "fiiNow": 37.32,
+   "fiiYearAgo": null,
    "fiiLatestQ": "Sep 2026"
   }
  },

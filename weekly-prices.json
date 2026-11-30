@@ -2,7 +2,7 @@
  "version": 1,
  "fetchedAtIST": "28 Nov, 09:13 am",
  "sessionDate": "27 Nov 2026",
- "source": "Yahoo Finance (NSE feed) via query1/query2 — weekly lens fetch, not the daily refresh",
+ "source": "Yahoo Finance (NSE feed) via query1/query2 \u2014 weekly lens fetch, not the daily refresh",
  "rupee": {
   "from": 95.47,
   "to": 92.45,
@@ -3875,6 +3875,13 @@
    "volAvg15": 144334,
    "volN": 15,
    "closes": 247
+  },
+  "AMAGI": {
+   "dma200": 491.67,
+   "vol": 137771,
+   "volAvg15": 395159,
+   "volN": 15,
+   "closes": 209
   }
  },
  "missing": [

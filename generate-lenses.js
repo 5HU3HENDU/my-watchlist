@@ -1,5 +1,5 @@
 // Generate lenses.html — the standalone investor-lenses page: two tabs,
-// "Nifty 500" (500 stocks) and "My watchlist" (151 stocks). Each cell
+// "Nifty 500" (500 stocks) and "My watchlist" (152 stocks). Each cell
 // carries lens dots; tap-a-stock popup shows last-5-days % moves and
 // per-lens check detail. Same controls per tab: Sector, A–Z, Lenses
 // sort pill, lens dot filter, settings. Default tab is My watchlist —
@@ -38,7 +38,7 @@ const wlNames = Object.fromEntries(wl.stocks.map(s => [s.sym, s.name]));
 const names = Object.assign({}, fin.names || {}, wlNames);
 const wlSet = new Set(wlSyms);
 // Confirmed-unlisted names (no NSE/BSE listing): grey placeholder tiles,
-// no price/data. Empty today — all 151 names are listed — but the design
+// no price/data. Empty today — all 152 names are listed — but the design
 // is live so a future unlisted name renders as a grey tile.
 const wlUnlisted = (wl.unlisted || []).map(u => u.name).sort((a, b) => a < b ? -1 : 1);
 const unlistedJson = JSON.stringify(wlUnlisted);
@@ -64,7 +64,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#05070a">
-<meta name="description" content="Your 151-stock watchlist and the Nifty 500, read through 7 investor lenses — green, red or neutral dots per stock, computed live in the browser.">
+<meta name="description" content="Your 152-stock watchlist and the Nifty 500, read through 7 investor lenses — green, red or neutral dots per stock, computed live in the browser.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.svg">
 <meta name="mobile-web-app-capable" content="yes">
@@ -487,7 +487,7 @@ function computeLenses(){
   // dots, "data not available yet") rather than breaking the page.
   if(typeof LensLogic==="undefined"||!FUND||!REAL){ LENS_WL=null; LENS_N500=null; RANK_WL=null; RANK_N500=null; return; }
   // Pledging is live for both tabs (v17): pledging.json covers the
-  // 554-symbol union (Stocks Sena), so both tabs pass PLEDGE.
+  // 555-symbol union (Stocks Sena), so both tabs pass PLEDGE.
   LENS_WL=LensLogic.compute(FUND,REAL,WP,SECTORS,WL_SYMS,PLEDGE);
   LENS_N500=LensLogic.compute(FUND,REAL,WP,SECTORS,N500_SYMS,PLEDGE);
   LENS_ASOF=FUND_ASOF;
