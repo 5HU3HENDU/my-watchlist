@@ -1,5 +1,5 @@
 {
- "fetchedAtIST": "28 Nov, 09:44 am",
+ "fetchedAtIST": "5 Dec, 10:54 am",
  "source": "stockssena",
  "stocks": {
   "360ONE": {
@@ -48,7 +48,7 @@
    "promoterPct": 68.82,
    "pledgedPct": 0,
    "dealsNet3m": 0,
-   "dealsN3m": 2,
+   "dealsN3m": 4,
    "dealsHas3m": true
   },
   "ABDL": {
@@ -173,9 +173,9 @@
   "AFCONS": {
    "promoterPct": 50.17,
    "pledgedPct": 100,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": 0.71,
+   "dealsN3m": 6,
+   "dealsHas3m": true
   },
   "AFFLE": {
    "promoterPct": 55.82,
@@ -217,6 +217,13 @@
    "pledgedPct": 0,
    "dealsNet3m": -0.02,
    "dealsN3m": 10,
+   "dealsHas3m": true
+  },
+  "AMAGI": {
+   "promoterPct": 14.66,
+   "pledgedPct": 3.1,
+   "dealsNet3m": 0,
+   "dealsN3m": 4,
    "dealsHas3m": true
   },
   "AMBER": {
@@ -278,8 +285,8 @@
   "APLAPOLLO": {
    "promoterPct": 28.18,
    "pledgedPct": 0,
-   "dealsNet3m": -437.07,
-   "dealsN3m": 5,
+   "dealsNet3m": -723.94,
+   "dealsN3m": 6,
    "dealsHas3m": true
   },
   "APOLLOHOSP": {
@@ -348,16 +355,16 @@
   "ASTERDM": {
    "promoterPct": 53.79,
    "pledgedPct": 66.99,
-   "dealsNet3m": 0,
-   "dealsN3m": 2,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "ASTRAL": {
    "promoterPct": 54.22,
    "pledgedPct": 0,
-   "dealsNet3m": 774.56,
-   "dealsN3m": 3,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "ATGL": {
    "promoterPct": 74.8,
@@ -369,9 +376,9 @@
   "ATHERENERG": {
    "promoterPct": 42.33,
    "pledgedPct": 0,
-   "dealsNet3m": 445.31,
-   "dealsN3m": 1,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "ATUL": {
    "promoterPct": 45.33,
@@ -436,13 +443,6 @@
    "dealsN3m": 7,
    "dealsHas3m": true
   },
-  "BAGMANE": {
-   "promoterPct": null,
-   "pledgedPct": null,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
-  },
   "BAJAJ-AUTO": {
    "promoterPct": 55.95,
    "pledgedPct": 0.01,
@@ -481,16 +481,16 @@
   "BALKRISIND": {
    "promoterPct": 58.29,
    "pledgedPct": 0,
-   "dealsNet3m": 232.69,
-   "dealsN3m": 1,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "BALRAMCHIN": {
    "promoterPct": 42.79,
    "pledgedPct": 0,
-   "dealsNet3m": 8.82,
-   "dealsN3m": 8,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "BANDHANBNK": {
    "promoterPct": 37,
@@ -859,8 +859,8 @@
   "CLEANMAX": {
    "promoterPct": 49.28,
    "pledgedPct": 9.45,
-   "dealsNet3m": -758.06,
-   "dealsN3m": 10,
+   "dealsNet3m": -758.07,
+   "dealsN3m": 4,
    "dealsHas3m": true
   },
   "CMPDI": {
@@ -887,9 +887,9 @@
   "COFORGE": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": -2976.2,
+   "dealsN3m": 4,
+   "dealsHas3m": true
   },
   "COHANCE": {
    "promoterPct": 57.48,
@@ -971,9 +971,9 @@
   "CROMPTON": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": -79.41,
+   "dealsN3m": 4,
+   "dealsHas3m": true
   },
   "CUB": {
    "promoterPct": 0,
@@ -1048,8 +1048,8 @@
   "DELTACORP": {
    "promoterPct": 34.47,
    "pledgedPct": 0,
-   "dealsNet3m": -1,
-   "dealsN3m": 46,
+   "dealsNet3m": 3.26,
+   "dealsN3m": 58,
    "dealsHas3m": true
   },
   "DEVYANI": {
@@ -1167,9 +1167,9 @@
   "EMCURE": {
    "promoterPct": 77.82,
    "pledgedPct": 0.04,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": -243.73,
+   "dealsN3m": 1,
+   "dealsHas3m": true
   },
   "EMMVEE": {
    "promoterPct": 80.03,
@@ -1195,9 +1195,9 @@
   "ENGINERSIN": {
    "promoterPct": 51.32,
    "pledgedPct": 0,
-   "dealsNet3m": -0.06,
-   "dealsN3m": 2,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "ENRIN": {
    "promoterPct": 75,
@@ -1216,15 +1216,15 @@
   "ESDS": {
    "promoterPct": 39.47,
    "pledgedPct": 0,
-   "dealsNet3m": 17.96,
-   "dealsN3m": 2,
+   "dealsNet3m": 93.98,
+   "dealsN3m": 1,
    "dealsHas3m": true
   },
   "ETERNAL": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": -3262.41,
-   "dealsN3m": 6,
+   "dealsNet3m": 0,
+   "dealsN3m": 2,
    "dealsHas3m": true
   },
   "EXIDEIND": {
@@ -1342,8 +1342,8 @@
   "GATECH": {
    "promoterPct": 0.63,
    "pledgedPct": 0,
-   "dealsNet3m": -12.68,
-   "dealsN3m": 10,
+   "dealsNet3m": 0.43,
+   "dealsN3m": 2,
    "dealsHas3m": true
   },
   "GENESYS": {
@@ -1510,8 +1510,8 @@
   "HAPPSTMNDS": {
    "promoterPct": 44.21,
    "pledgedPct": 0,
-   "dealsNet3m": -35.26,
-   "dealsN3m": 5,
+   "dealsNet3m": 3.1,
+   "dealsN3m": 16,
    "dealsHas3m": true
   },
   "HAVELLS": {
@@ -1566,8 +1566,8 @@
   "HEGAM": {
    "promoterPct": 60.72,
    "pledgedPct": 0,
-   "dealsNet3m": 26.44,
-   "dealsN3m": 1,
+   "dealsNet3m": 24.42,
+   "dealsN3m": 13,
    "dealsHas3m": true
   },
   "HEROMOTOCO": {
@@ -1727,9 +1727,9 @@
   "IFCI": {
    "promoterPct": 72.57,
    "pledgedPct": 0,
-   "dealsNet3m": 77.65,
-   "dealsN3m": 18,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "IGIL": {
    "promoterPct": 76.55,
@@ -1755,9 +1755,9 @@
   "IKS": {
    "promoterPct": 63.72,
    "pledgedPct": 0,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": 0,
+   "dealsN3m": 2,
+   "dealsHas3m": true
   },
   "INDHOTEL": {
    "promoterPct": 38.12,
@@ -1797,8 +1797,8 @@
   "INDOTHAI": {
    "promoterPct": 54.77,
    "pledgedPct": 0,
-   "dealsNet3m": -11.69,
-   "dealsN3m": 28,
+   "dealsNet3m": -14.23,
+   "dealsN3m": 24,
    "dealsHas3m": true
   },
   "INDUSINDBK": {
@@ -1909,9 +1909,9 @@
   "ITCHOTELS": {
    "promoterPct": 39.85,
    "pledgedPct": 0,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": 0.02,
+   "dealsN3m": 30,
+   "dealsHas3m": true
   },
   "ITI": {
    "promoterPct": 90.02,
@@ -2098,8 +2098,8 @@
   "KAYNES": {
    "promoterPct": 53.31,
    "pledgedPct": 0,
-   "dealsNet3m": 4.8,
-   "dealsN3m": 10,
+   "dealsNet3m": 3.57,
+   "dealsN3m": 14,
    "dealsHas3m": true
   },
   "KEC": {
@@ -2203,9 +2203,9 @@
   "LAURUSLABS": {
    "promoterPct": 27.47,
    "pledgedPct": 2.19,
-   "dealsNet3m": -2715.28,
-   "dealsN3m": 5,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "LEMONTREE": {
    "promoterPct": 22.32,
@@ -2217,8 +2217,8 @@
   "LENSKART": {
    "promoterPct": 17.52,
    "pledgedPct": 0,
-   "dealsNet3m": -3210.8,
-   "dealsN3m": 13,
+   "dealsNet3m": -2390.57,
+   "dealsN3m": 6,
    "dealsHas3m": true
   },
   "LGEINDIA": {
@@ -2371,8 +2371,8 @@
   "MCLOUD": {
    "promoterPct": 54.04,
    "pledgedPct": 59.01,
-   "dealsNet3m": 0.01,
-   "dealsN3m": 2,
+   "dealsNet3m": -10.84,
+   "dealsN3m": 5,
    "dealsHas3m": true
   },
   "MCX": {
@@ -2392,8 +2392,8 @@
   "MEESHO": {
    "promoterPct": 16.34,
    "pledgedPct": 0,
-   "dealsNet3m": 0.04,
-   "dealsN3m": 66,
+   "dealsNet3m": -1780.11,
+   "dealsN3m": 49,
    "dealsHas3m": true
   },
   "MFSL": {
@@ -2448,9 +2448,9 @@
   "MOSCHIP": {
    "promoterPct": 39.17,
    "pledgedPct": 0,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": -1.4,
+   "dealsN3m": 4,
+   "dealsHas3m": true
   },
   "MOTHERSON": {
    "promoterPct": 48.6,
@@ -2700,8 +2700,8 @@
   "OLAELEC": {
    "promoterPct": 32.49,
    "pledgedPct": 12.31,
-   "dealsNet3m": -1.55,
-   "dealsN3m": 8,
+   "dealsNet3m": 2.14,
+   "dealsN3m": 14,
    "dealsHas3m": true
   },
   "OLECTRA": {
@@ -2756,9 +2756,9 @@
   "PAYTM": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": 0.02,
+   "dealsN3m": 20,
+   "dealsHas3m": true
   },
   "PCBL": {
    "promoterPct": 53.38,
@@ -2819,15 +2819,15 @@
   "PIIND": {
    "promoterPct": 46.09,
    "pledgedPct": 0,
-   "dealsNet3m": -1.27,
-   "dealsN3m": 2,
+   "dealsNet3m": 495.24,
+   "dealsN3m": 4,
    "dealsHas3m": true
   },
   "PINELABS": {
    "promoterPct": 0,
    "pledgedPct": null,
    "dealsNet3m": 316.07,
-   "dealsN3m": 24,
+   "dealsN3m": 14,
    "dealsHas3m": true
   },
   "PIRAMALFIN": {
@@ -3106,9 +3106,9 @@
   "SBICARD": {
    "promoterPct": 68.86,
    "pledgedPct": 0,
-   "dealsNet3m": -32.65,
-   "dealsN3m": 3,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "SBIFUNDS": {
    "promoterPct": 88.21,
@@ -3155,8 +3155,8 @@
   "SHADOWFAX": {
    "promoterPct": 16.46,
    "pledgedPct": 0,
-   "dealsNet3m": -114.8,
-   "dealsN3m": 1,
+   "dealsNet3m": 8.58,
+   "dealsN3m": 2,
    "dealsHas3m": true
   },
   "SHAREINDIA": {
@@ -3169,9 +3169,9 @@
   "SHIPROCKET": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": -0.07,
-   "dealsN3m": 2,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "SHREECEM": {
    "promoterPct": 62.55,
@@ -3225,8 +3225,8 @@
   "SKYWAYS": {
    "promoterPct": 56.82,
    "pledgedPct": 0,
-   "dealsNet3m": 44.21,
-   "dealsN3m": 79,
+   "dealsNet3m": 14.05,
+   "dealsN3m": 59,
    "dealsHas3m": true
   },
   "SOBHA": {
@@ -3267,8 +3267,8 @@
   "STLNETWORK": {
    "promoterPct": 44.11,
    "pledgedPct": 0,
-   "dealsNet3m": -52.39,
-   "dealsN3m": 16,
+   "dealsNet3m": -51.8,
+   "dealsN3m": 18,
    "dealsHas3m": true
   },
   "STLTECH": {
@@ -3337,8 +3337,8 @@
   "SWIGGY": {
    "promoterPct": 0,
    "pledgedPct": null,
-   "dealsNet3m": 1037.41,
-   "dealsN3m": 11,
+   "dealsNet3m": -3.6,
+   "dealsN3m": 9,
    "dealsHas3m": true
   },
   "SYNGENE": {
@@ -3349,7 +3349,7 @@
    "dealsHas3m": false
   },
   "SYRMA": {
-   "promoterPct": 41.63,
+   "promoterPct": 41.71,
    "pledgedPct": 0,
    "dealsNet3m": null,
    "dealsN3m": 0,
@@ -3384,57 +3384,57 @@
    "dealsHas3m": false
   },
   "TATACONSUM": {
-   "promoterPct": 33.83,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TATAELXSI": {
-   "promoterPct": 43.89,
-   "pledgedPct": 0,
-   "dealsNet3m": -0.42,
-   "dealsN3m": 2,
-   "dealsHas3m": true
+   "promoterPct": null,
+   "pledgedPct": null,
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "TATAINVEST": {
-   "promoterPct": 73.38,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TATAPOWER": {
-   "promoterPct": 46.86,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TATASTEEL": {
-   "promoterPct": 32.94,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TATATECH": {
-   "promoterPct": 55.17,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TBOTEK": {
-   "promoterPct": 44.41,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
   },
   "TCS": {
-   "promoterPct": 71.77,
-   "pledgedPct": 0,
+   "promoterPct": null,
+   "pledgedPct": null,
    "dealsNet3m": null,
    "dealsN3m": 0,
    "dealsHas3m": false
@@ -3470,8 +3470,8 @@
   "TEJASNET": {
    "promoterPct": 53.28,
    "pledgedPct": 0,
-   "dealsNet3m": 28.57,
-   "dealsN3m": 10,
+   "dealsNet3m": -0.69,
+   "dealsN3m": 6,
    "dealsHas3m": true
   },
   "TENNIND": {
@@ -3659,9 +3659,9 @@
   "URBANCO": {
    "promoterPct": 17.23,
    "pledgedPct": 0,
-   "dealsNet3m": null,
-   "dealsN3m": 0,
-   "dealsHas3m": false
+   "dealsNet3m": 0,
+   "dealsN3m": 2,
+   "dealsHas3m": true
   },
   "USHAMART": {
    "promoterPct": 40.09,
@@ -3757,9 +3757,9 @@
   "VTL": {
    "promoterPct": 65.06,
    "pledgedPct": 0,
-   "dealsNet3m": -0.11,
-   "dealsN3m": 2,
-   "dealsHas3m": true
+   "dealsNet3m": null,
+   "dealsN3m": 0,
+   "dealsHas3m": false
   },
   "WAAREEENER": {
    "promoterPct": 64.12,
@@ -3813,8 +3813,8 @@
   "XTRANET": {
    "promoterPct": 62.62,
    "pledgedPct": 0,
-   "dealsNet3m": 6.43,
-   "dealsN3m": 40,
+   "dealsNet3m": 6.58,
+   "dealsN3m": 36,
    "dealsHas3m": true
   },
   "YATRA": {
@@ -3841,8 +3841,8 @@
   "ZEEL": {
    "promoterPct": 3.99,
    "pledgedPct": 5.38,
-   "dealsNet3m": 18.53,
-   "dealsN3m": 8,
+   "dealsNet3m": 17.24,
+   "dealsN3m": 4,
    "dealsHas3m": true
   },
   "ZENSARTECH": {

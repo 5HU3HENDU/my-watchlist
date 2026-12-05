@@ -1,5 +1,5 @@
 {
- "fetchedAtIST": "28 Nov, 09:53 am",
+ "fetchedAtIST": "5 Dec, 11:03 am",
  "source": "yahoo",
  "stocks": {
   "360ONE": {
@@ -48,12 +48,12 @@
    "estDrift30": null
   },
   "ABBOTINDIA": {
-   "surpriseAvg": -0.8166666666666665,
-   "surpriseN": 3,
+   "surpriseAvg": -0.8574999999999999,
+   "surpriseN": 4,
    "surpriseLast": 0.56,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
    "estDrift30": null
   },
   "ABCAPITAL": {
@@ -281,13 +281,22 @@
    "revDown30": null,
    "estDrift30": null
   },
+  "AMAGI": {
+   "surpriseAvg": 44.71,
+   "surpriseN": 3,
+   "surpriseLast": 55.71,
+   "revNet30": 0,
+   "revUp30": 0,
+   "revDown30": 0,
+   "estDrift30": null
+  },
   "AMBER": {
    "surpriseAvg": -33.33,
    "surpriseN": 4,
    "surpriseLast": -100,
-   "revNet30": -1,
+   "revNet30": 0,
    "revUp30": 0,
-   "revDown30": 1,
+   "revDown30": 0,
    "estDrift30": -38.54755474452555
   },
   "AMBUJACEM": {
@@ -360,7 +369,7 @@
    "revNet30": 1,
    "revUp30": 1,
    "revDown30": 0,
-   "estDrift30": 7.173592935449107
+   "estDrift30": 0
   },
   "APOLLOHOSP": {
    "surpriseAvg": 5.782500000000001,
@@ -429,9 +438,9 @@
    "surpriseAvg": -7.202500000000001,
    "surpriseN": 4,
    "surpriseLast": -1.87,
-   "revNet30": -2,
-   "revUp30": 0,
-   "revDown30": 2,
+   "revNet30": 1,
+   "revUp30": 1,
+   "revDown30": 0,
    "estDrift30": null
   },
   "ASIANPAINT": {
@@ -525,13 +534,13 @@
    "estDrift30": null
   },
   "AVANTIFEED": {
-   "surpriseAvg": 1.8800000000000001,
+   "surpriseAvg": -8.115,
    "surpriseN": 4,
    "surpriseLast": -4.39,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": -42.727272727272734
+   "estDrift30": -27.72277227722772
   },
   "AWL": {
    "surpriseAvg": null,
@@ -549,7 +558,7 @@
    "revNet30": 0,
    "revUp30": 1,
    "revDown30": 1,
-   "estDrift30": 0.04379242391065474
+   "estDrift30": -0.37207266360252705
   },
   "AZAD": {
    "surpriseAvg": 2.415,
@@ -560,15 +569,6 @@
    "revDown30": 0,
    "estDrift30": -18.9522342064715
   },
-  "BAGMANE": {
-   "surpriseAvg": null,
-   "surpriseN": 0,
-   "surpriseLast": null,
-   "revNet30": null,
-   "revUp30": null,
-   "revDown30": null,
-   "estDrift30": null
-  },
   "BAJAJ-AUTO": {
    "surpriseAvg": 5.2125,
    "surpriseN": 4,
@@ -576,7 +576,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": 0.13980228428832572
+   "estDrift30": -0.3194784985306114
   },
   "BAJAJFINSV": {
    "surpriseAvg": 24.424999999999997,
@@ -702,7 +702,7 @@
    "revNet30": -2,
    "revUp30": 0,
    "revDown30": 2,
-   "estDrift30": 0.424964931082863
+   "estDrift30": 4.115573770491811
   },
   "BELRISE": {
    "surpriseAvg": -1.085,
@@ -747,7 +747,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -2.5016035920461874
+   "estDrift30": 3.1811894882434237
   },
   "BHARTIARTL": {
    "surpriseAvg": 6.17,
@@ -756,7 +756,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -3.35735107750292
+   "estDrift30": -5.566823755696111
   },
   "BHARTIHEXA": {
    "surpriseAvg": 3.84,
@@ -849,13 +849,13 @@
    "estDrift30": -1.2820512820512775
   },
   "BRITANNIA": {
-   "surpriseAvg": 3.125,
+   "surpriseAvg": -0.022499999999999964,
    "surpriseN": 4,
    "surpriseLast": 1.79,
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": 1.4202660213650402
+   "estDrift30": 0.3177993961581337
   },
   "BSE": {
    "surpriseAvg": 12.504999999999999,
@@ -1128,12 +1128,12 @@
    "estDrift30": 0
   },
   "COCHINSHIP": {
-   "surpriseAvg": -37.352500000000006,
+   "surpriseAvg": -23.6275,
    "surpriseN": 4,
    "surpriseLast": -72.93,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
    "estDrift30": null
   },
   "COFORGE": {
@@ -1224,7 +1224,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -3.788860103626937
+   "estDrift30": 0
   },
   "CREDITACC": {
    "surpriseAvg": 13.450000000000001,
@@ -1296,7 +1296,7 @@
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": -5.590062111801246
+   "estDrift30": 0
   },
   "DALBHARAT": {
    "surpriseAvg": -8.9575,
@@ -1308,13 +1308,13 @@
    "estDrift30": -61.57059314954052
   },
   "DATAPATTNS": {
-   "surpriseAvg": 8.985,
+   "surpriseAvg": -16.2975,
    "surpriseN": 4,
-   "surpriseLast": 0.51,
+   "surpriseLast": -51.18,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": -61.25186289120714
+   "estDrift30": -0.5646173149309904
   },
   "DEEPAKFERT": {
    "surpriseAvg": 1.8566666666666667,
@@ -1437,9 +1437,9 @@
    "surpriseAvg": 2.1475,
    "surpriseN": 4,
    "surpriseLast": -3.64,
-   "revNet30": -1,
-   "revUp30": 0,
-   "revDown30": 1,
+   "revNet30": 2,
+   "revUp30": 2,
+   "revDown30": 0,
    "estDrift30": 3.6170657066476966
   },
   "EIDPARRY": {
@@ -1659,13 +1659,13 @@
    "estDrift30": null
   },
   "FORTIS": {
-   "surpriseAvg": -8.0075,
+   "surpriseAvg": -7.265,
    "surpriseN": 4,
    "surpriseLast": -6.31,
-   "revNet30": -1,
-   "revUp30": 0,
+   "revNet30": 0,
+   "revUp30": 1,
    "revDown30": 1,
-   "estDrift30": -6.449893390191902
+   "estDrift30": -3.1308304891922627
   },
   "FRACTAL": {
    "surpriseAvg": 11.303333333333335,
@@ -1677,9 +1677,9 @@
    "estDrift30": -8.679245283018867
   },
   "FSL": {
-   "surpriseAvg": -3.6500000000000004,
+   "surpriseAvg": -3.3600000000000003,
    "surpriseN": 4,
-   "surpriseLast": -2.65,
+   "surpriseLast": -1.49,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
@@ -1692,7 +1692,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -5.857740585774058
+   "estDrift30": -4.353741496598632
   },
   "GAIL": {
    "surpriseAvg": 21.520000000000003,
@@ -1902,8 +1902,8 @@
    "estDrift30": null
   },
   "GRSE": {
-   "surpriseAvg": 31.74,
-   "surpriseN": 3,
+   "surpriseAvg": 29.474999999999998,
+   "surpriseN": 4,
    "surpriseLast": -10.52,
    "revNet30": 0,
    "revUp30": 0,
@@ -1998,7 +1998,7 @@
    "revNet30": 0,
    "revUp30": 1,
    "revDown30": 1,
-   "estDrift30": 0.7355787843592771
+   "estDrift30": -0.422751729438891
   },
   "HDFCLIFE": {
    "surpriseAvg": -30.3,
@@ -2025,7 +2025,7 @@
    "revNet30": 0,
    "revUp30": 1,
    "revDown30": 1,
-   "estDrift30": -1.4130988670882205
+   "estDrift30": 0
   },
   "HEXT": {
    "surpriseAvg": 5.285,
@@ -2142,15 +2142,15 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -11.831818181818187
+   "estDrift30": -2.2221708653844443
   },
   "ICICIAMC": {
    "surpriseAvg": -0.0300000000000001,
    "surpriseN": 3,
    "surpriseLast": -2.68,
-   "revNet30": -1,
+   "revNet30": 0,
    "revUp30": 0,
-   "revDown30": 1,
+   "revDown30": 0,
    "estDrift30": 0.38004750593823416
   },
   "ICICIBANK": {
@@ -2160,7 +2160,7 @@
    "revNet30": 2,
    "revUp30": 2,
    "revDown30": 0,
-   "estDrift30": 0
+   "estDrift30": -0.33341271731364747
   },
   "ICICIGI": {
    "surpriseAvg": -8.807500000000001,
@@ -2253,12 +2253,12 @@
    "estDrift30": null
   },
   "IKS": {
-   "surpriseAvg": 1.5175,
+   "surpriseAvg": -0.7025000000000001,
    "surpriseN": 4,
    "surpriseLast": -3.64,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
    "estDrift30": null
   },
   "INDHOTEL": {
@@ -2571,9 +2571,9 @@
    "surpriseAvg": null,
    "surpriseN": 0,
    "surpriseLast": null,
-   "revNet30": null,
-   "revUp30": null,
-   "revDown30": null,
+   "revNet30": 0,
+   "revUp30": 0,
+   "revDown30": 0,
    "estDrift30": null
   },
   "JPPOWER": {
@@ -2676,13 +2676,13 @@
    "estDrift30": 5.131047619047618
   },
   "KALYANKJIL": {
-   "surpriseAvg": 3.4749999999999996,
-   "surpriseN": 4,
+   "surpriseAvg": 4.1,
+   "surpriseN": 3,
    "surpriseLast": 0.45,
-   "revNet30": -1,
-   "revUp30": 0,
-   "revDown30": 1,
-   "estDrift30": -10.495496059835379
+   "revNet30": 1,
+   "revUp30": 1,
+   "revDown30": 0,
+   "estDrift30": 5.903665165713359
   },
   "KARURVYSYA": {
    "surpriseAvg": 12.629999999999999,
@@ -2778,8 +2778,8 @@
    "surpriseAvg": -3.644999999999999,
    "surpriseN": 4,
    "surpriseLast": 3.42,
-   "revNet30": 0,
-   "revUp30": 1,
+   "revNet30": -1,
+   "revUp30": 0,
    "revDown30": 1,
    "estDrift30": -1.5418502202643234
   },
@@ -2874,13 +2874,13 @@
    "estDrift30": 8.630136986301373
   },
   "LICI": {
-   "surpriseAvg": 34.3025,
+   "surpriseAvg": 18.065,
    "surpriseN": 4,
    "surpriseLast": 0,
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -3.427419354838708
+   "estDrift30": -27.293577981651378
   },
   "LINDEINDIA": {
    "surpriseAvg": null,
@@ -2970,7 +2970,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": 3.1413612565444975
+   "estDrift30": 1.4543339150668992
   },
   "M&MFIN": {
    "surpriseAvg": 2.7424999999999997,
@@ -2994,9 +2994,9 @@
    "surpriseAvg": -3.6350000000000007,
    "surpriseN": 4,
    "surpriseLast": -2.95,
-   "revNet30": 1,
-   "revUp30": 1,
-   "revDown30": 0,
+   "revNet30": -1,
+   "revUp30": 0,
+   "revDown30": 1,
    "estDrift30": -4.319371727748692
   },
   "MANKIND": {
@@ -3024,7 +3024,7 @@
    "revNet30": -2,
    "revUp30": 0,
    "revDown30": 2,
-   "estDrift30": -21.07870232788509
+   "estDrift30": 0
   },
   "MAXHEALTH": {
    "surpriseAvg": -11.490000000000002,
@@ -3033,7 +3033,7 @@
    "revNet30": 1,
    "revUp30": 1,
    "revDown30": 0,
-   "estDrift30": 12.302205882352935
+   "estDrift30": 13.134074074074075
   },
   "MAZDOCK": {
    "surpriseAvg": -8.8575,
@@ -3174,19 +3174,19 @@
    "surpriseAvg": -4.16,
    "surpriseN": 4,
    "surpriseLast": 4.49,
-   "revNet30": 0,
+   "revNet30": -2,
    "revUp30": 0,
-   "revDown30": 0,
+   "revDown30": 2,
    "estDrift30": -1.821700969948492
   },
   "MRF": {
-   "surpriseAvg": 3.5049999999999994,
+   "surpriseAvg": 5.047499999999999,
    "surpriseN": 4,
    "surpriseLast": -12.83,
-   "revNet30": 1,
-   "revUp30": 1,
-   "revDown30": 0,
-   "estDrift30": 5.5050718512257
+   "revNet30": -1,
+   "revUp30": 0,
+   "revDown30": 1,
+   "estDrift30": null
   },
   "MRPL": {
    "surpriseAvg": null,
@@ -3414,12 +3414,12 @@
    "estDrift30": null
   },
   "NUVAMA": {
-   "surpriseAvg": 0.6479999999999999,
-   "surpriseN": 5,
-   "surpriseLast": 2.77,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
+   "surpriseAvg": 0,
+   "surpriseN": 4,
+   "surpriseLast": -4.41,
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
    "estDrift30": null
   },
   "NUVOCO": {
@@ -3471,9 +3471,9 @@
    "surpriseAvg": 0.6674999999999995,
    "surpriseN": 4,
    "surpriseLast": 6.02,
-   "revNet30": 1,
-   "revUp30": 1,
-   "revDown30": 0,
+   "revNet30": -1,
+   "revUp30": 0,
+   "revDown30": 1,
    "estDrift30": -5.797101449275368
   },
   "OLECTRA": {
@@ -3498,10 +3498,10 @@
    "surpriseAvg": 3.5324999999999998,
    "surpriseN": 4,
    "surpriseLast": 5.64,
-   "revNet30": -1,
+   "revNet30": 0,
    "revUp30": 0,
-   "revDown30": 1,
-   "estDrift30": -2.913631633714874
+   "revDown30": 0,
+   "estDrift30": null
   },
   "PACEDIGITK": {
    "surpriseAvg": null,
@@ -3552,10 +3552,10 @@
    "surpriseAvg": -16.4875,
    "surpriseN": 4,
    "surpriseLast": -37.33,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
-   "estDrift30": 0
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
+   "estDrift30": null
   },
   "PERSISTENT": {
    "surpriseAvg": -9.6075,
@@ -3861,7 +3861,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": 11.949685534591195
+   "estDrift30": -7.303370786516854
   },
   "RHIM": {
    "surpriseAvg": null,
@@ -3873,8 +3873,8 @@
    "estDrift30": null
   },
   "RITES": {
-   "surpriseAvg": 15.13,
-   "surpriseN": 3,
+   "surpriseAvg": 11.49,
+   "surpriseN": 2,
    "surpriseLast": 23.48,
    "revNet30": null,
    "revUp30": null,
@@ -3918,13 +3918,13 @@
    "estDrift30": 2.0408163265306047
   },
   "RUBICON": {
-   "surpriseAvg": 15.712499999999999,
+   "surpriseAvg": 12.445,
    "surpriseN": 4,
    "surpriseLast": 6.08,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": 0
+   "estDrift30": 5.769230769230766
   },
   "RVNL": {
    "surpriseAvg": null,
@@ -3978,7 +3978,7 @@
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -2.19224283305228
+   "estDrift30": 1.3793103448275978
   },
   "SARDAEN": {
    "surpriseAvg": -38.35,
@@ -4035,13 +4035,13 @@
    "estDrift30": null
   },
   "SCHNEIDER": {
-   "surpriseAvg": -48.8675,
+   "surpriseAvg": -57.3925,
    "surpriseN": 4,
    "surpriseLast": -44.97,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": -30.879447852760727
+   "estDrift30": 0
   },
   "SCI": {
    "surpriseAvg": null,
@@ -4116,13 +4116,13 @@
    "estDrift30": 12.596633778293679
   },
   "SIEMENS": {
-   "surpriseAvg": -9.442499999999999,
+   "surpriseAvg": -6.8275,
    "surpriseN": 4,
    "surpriseLast": 18.2,
-   "revNet30": 0,
-   "revUp30": 0,
-   "revDown30": 0,
-   "estDrift30": -100
+   "revNet30": null,
+   "revUp30": null,
+   "revDown30": null,
+   "estDrift30": null
   },
   "SIGNATURE": {
    "surpriseAvg": -29.05,
@@ -4176,7 +4176,7 @@
    "revNet30": 1,
    "revUp30": 1,
    "revDown30": 0,
-   "estDrift30": -2.79012658227849
+   "estDrift30": 0
   },
   "SRF": {
    "surpriseAvg": 15.610000000000001,
@@ -4332,13 +4332,13 @@
    "estDrift30": null
   },
   "TATACHEM": {
-   "surpriseAvg": -89.5825,
+   "surpriseAvg": -50,
    "surpriseN": 4,
    "surpriseLast": -100,
    "revNet30": -1,
    "revUp30": 0,
    "revDown30": 1,
-   "estDrift30": -91.61771037181997
+   "estDrift30": -79.51807228915662
   },
   "TATACOMM": {
    "surpriseAvg": -1.2849999999999993,
@@ -4377,21 +4377,21 @@
    "estDrift30": null
   },
   "TATAPOWER": {
-   "surpriseAvg": -4.898000000000001,
-   "surpriseN": 5,
+   "surpriseAvg": -4.1,
+   "surpriseN": 4,
    "surpriseLast": 8.24,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": null
+   "estDrift30": 10.584958217270204
   },
   "TATASTEEL": {
    "surpriseAvg": -15.415,
    "surpriseN": 4,
    "surpriseLast": -20.69,
-   "revNet30": -1,
-   "revUp30": 0,
-   "revDown30": 1,
+   "revNet30": 1,
+   "revUp30": 1,
+   "revDown30": 0,
    "estDrift30": 5.645161290322579
   },
   "TATATECH": {
@@ -4437,7 +4437,7 @@
    "revNet30": 1,
    "revUp30": 3,
    "revDown30": 2,
-   "estDrift30": 1.449930038103812
+   "estDrift30": 0
   },
   "TECHNOE": {
    "surpriseAvg": null,
@@ -4521,9 +4521,9 @@
    "estDrift30": null
   },
   "TITAGARH": {
-   "surpriseAvg": -30.38,
-   "surpriseN": 1,
-   "surpriseLast": -30.38,
+   "surpriseAvg": null,
+   "surpriseN": 0,
+   "surpriseLast": null,
    "revNet30": null,
    "revUp30": null,
    "revDown30": null,
@@ -4551,10 +4551,10 @@
    "surpriseAvg": -41.9675,
    "surpriseN": 4,
    "surpriseLast": -84.89,
-   "revNet30": -1,
+   "revNet30": -2,
    "revUp30": 0,
-   "revDown30": 1,
-   "estDrift30": -35.25398028809705
+   "revDown30": 2,
+   "estDrift30": -46.929492039423806
   },
   "TONBO": {
    "surpriseAvg": null,
@@ -4569,10 +4569,10 @@
    "surpriseAvg": -7.1125,
    "surpriseN": 4,
    "surpriseLast": -12.09,
-   "revNet30": -1,
+   "revNet30": 0,
    "revUp30": 0,
-   "revDown30": 1,
-   "estDrift30": -6.88159789256742
+   "revDown30": 0,
+   "estDrift30": -13.661335797859838
   },
   "TORNTPOWER": {
    "surpriseAvg": -1.9500000000000004,
@@ -4602,13 +4602,13 @@
    "estDrift30": null
   },
   "TRITURBINE": {
-   "surpriseAvg": -13.104999999999999,
+   "surpriseAvg": -17.549999999999997,
    "surpriseN": 4,
    "surpriseLast": -32.8,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": 4.1666666666666705
+   "estDrift30": 26.596071428571438
   },
   "TTML": {
    "surpriseAvg": null,
@@ -4698,7 +4698,7 @@
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": null
+   "estDrift30": 0
   },
   "URBANCO": {
    "surpriseAvg": -28.415000000000003,
@@ -4872,13 +4872,13 @@
    "estDrift30": -5.000000000000004
   },
   "WHIRLPOOL": {
-   "surpriseAvg": -19.66,
-   "surpriseN": 5,
+   "surpriseAvg": -11.1675,
+   "surpriseN": 4,
    "surpriseLast": -20.8,
    "revNet30": 0,
    "revUp30": 0,
    "revDown30": 0,
-   "estDrift30": null
+   "estDrift30": -21.666666666666664
   },
   "WIPRO": {
    "surpriseAvg": -1.505,
