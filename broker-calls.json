@@ -1,5 +1,5 @@
 {
- "fetchedAtIST": "5 Dec, 11:45 am",
+ "fetchedAtIST": "12 Dec, 11:16 am",
  "source": "moneycontrol",
  "stocks": {
   "360ONE": [
@@ -32,11 +32,37 @@
   ],
   "AARTIIND": [],
   "AAVAS": [],
-  "ABB": [],
+  "ABB": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "HOLD",
+    "target": 7200,
+    "date": "17 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "HOLD",
+    "target": 7016,
+    "date": "16 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 8200,
+    "date": "14 Nov 2026"
+   }
+  ],
   "ABBOTINDIA": [],
   "ABCAPITAL": [],
   "ABDL": [],
-  "ABREL": [],
+  "ABREL": [
+   {
+    "firm": "Anand Rathi",
+    "rating": "BUY",
+    "target": 1345,
+    "date": "2 Nov 2026"
+   }
+  ],
   "ABSLAMC": [
    {
     "firm": "Motilal Oswal",
@@ -60,7 +86,14 @@
   "ACC": [],
   "ACE": [],
   "ACEVECTOR": [],
-  "ACMESOLAR": [],
+  "ACMESOLAR": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 520,
+    "date": "30 Oct 2026"
+   }
+  ],
   "ACUTAAS": [
    {
     "firm": "Prabhudas Lilladher",
@@ -71,8 +104,21 @@
   ],
   "ADANIENSOL": [],
   "ADANIENT": [],
-  "ADANIGREEN": [],
+  "ADANIGREEN": [
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 1700,
+    "date": "22 Oct 2026"
+   }
+  ],
   "ADANIPORTS": [
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 2300,
+    "date": "6 Dec 2026"
+   },
    {
     "firm": "Prabhudas Lilladher",
     "rating": "BUY",
@@ -84,12 +130,6 @@
     "rating": "BUY",
     "target": 2130,
     "date": "23 Oct 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 2130,
-    "date": "7 Sep 2026"
    }
   ],
   "ADANIPOWER": [],
@@ -166,7 +206,14 @@
    }
   ],
   "ANURAS": [],
-  "APARINDS": [],
+  "APARINDS": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 16674,
+    "date": "30 Oct 2026"
+   }
+  ],
   "APLAPOLLO": [
    {
     "firm": "Motilal Oswal",
@@ -273,7 +320,20 @@
     "date": "10 Nov 2026"
    }
   ],
-  "ATUL": [],
+  "ATUL": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 7100,
+    "date": "24 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 6690,
+    "date": "23 Oct 2026"
+   }
+  ],
   "AUBANK": [],
   "AUROPHARMA": [
    {
@@ -283,7 +343,20 @@
     "date": "16 Nov 2026"
    }
   ],
-  "AVANCE": [],
+  "AVANCE": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 1750,
+    "date": "30 Nov 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1600,
+    "date": "25 Oct 2026"
+   }
+  ],
   "AVANTEL": [],
   "AVANTIFEED": [],
   "AWL": [],
@@ -308,6 +381,12 @@
   "BAJAJHLDNG": [],
   "BAJFINANCE": [
    {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 1250,
+    "date": "8 Dec 2026"
+   },
+   {
     "firm": "ICICI Securities",
     "rating": "BUY",
     "target": 1350,
@@ -326,7 +405,20 @@
     "date": "20 Oct 2026"
    }
   ],
-  "BALKRISIND": [],
+  "BALKRISIND": [
+   {
+    "firm": "Anand Rathi",
+    "rating": "BUY",
+    "target": 2950,
+    "date": "12 Nov 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 2675,
+    "date": "22 Oct 2026"
+   }
+  ],
   "BALRAMCHIN": [],
   "BANDHANBNK": [
    {
@@ -354,8 +446,40 @@
   "BATAINDIA": [],
   "BBOX": [],
   "BCG": [],
-  "BDL": [],
-  "BEL": [],
+  "BDL": [
+   {
+    "firm": "Choice Institutional Equities",
+    "rating": "BUY",
+    "target": 1600,
+    "date": "13 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 1130,
+    "date": "12 Nov 2026"
+   }
+  ],
+  "BEL": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 446,
+    "date": "4 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 490,
+    "date": "4 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 540,
+    "date": "3 Nov 2026"
+   }
+  ],
   "BELRISE": [],
   "BEML": [],
   "BERGEPAINT": [],
@@ -363,7 +487,14 @@
   "BHARATFORG": [],
   "BHARTIARTL": [],
   "BHARTIHEXA": [],
-  "BHEL": [],
+  "BHEL": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "REDUCE",
+    "target": 426,
+    "date": "14 Oct 2026"
+   }
+  ],
   "BIOCON": [],
   "BIRET": [
    {
@@ -405,6 +536,12 @@
   "BPCL": [],
   "BRIGADE": [
    {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 885,
+    "date": "11 Dec 2026"
+   },
+   {
     "firm": "Prabhudas Lilladher",
     "rating": "BUY",
     "target": 700,
@@ -421,15 +558,16 @@
     "rating": "BUY",
     "target": 885,
     "date": "16 Sep 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 900,
-    "date": "6 Sep 2026"
    }
   ],
-  "BRITANNIA": [],
+  "BRITANNIA": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 6046,
+    "date": "6 Nov 2026"
+   }
+  ],
   "BSE": [],
   "BSOFT": [],
   "CAMS": [
@@ -448,7 +586,14 @@
     "date": "15 Oct 2026"
    }
   ],
-  "CANFINHOME": [],
+  "CANFINHOME": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 1090,
+    "date": "12 Oct 2026"
+   }
+  ],
   "CANHLIFE": [
    {
     "firm": "Motilal Oswal",
@@ -478,7 +623,20 @@
     "date": "2 Nov 2026"
    }
   ],
-  "CEATLTD": [],
+  "CEATLTD": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 4500,
+    "date": "15 Oct 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 3734,
+    "date": "15 Oct 2026"
+   }
+  ],
   "CEMPRO": [],
   "CENTRALBK": [],
   "CESC": [
@@ -496,12 +654,26 @@
    }
   ],
   "CGCL": [],
-  "CGPOWER": [],
+  "CGPOWER": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 1140,
+    "date": "25 Oct 2026"
+   }
+  ],
   "CHAMBLFERT": [],
   "CHENNPETRO": [],
   "CHOICEIN": [],
   "CHOLAFIN": [],
-  "CHOLAHLDNG": [],
+  "CHOLAHLDNG": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1950,
+    "date": "29 Oct 2026"
+   }
+  ],
   "CIEINDIA": [
    {
     "firm": "ICICI Securities",
@@ -516,13 +688,45 @@
     "date": "1 Nov 2026"
    }
   ],
-  "CIPLA": [],
-  "CLEAN": [],
+  "CIPLA": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1610,
+    "date": "28 Oct 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 1450,
+    "date": "27 Oct 2026"
+   }
+  ],
+  "CLEAN": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 770,
+    "date": "1 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 827,
+    "date": "21 Oct 2026"
+   }
+  ],
   "CLEANMAX": [],
   "CMPDI": [],
   "COALINDIA": [],
   "COCHINSHIP": [],
   "COFORGE": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 2860,
+    "date": "9 Dec 2026"
+   },
    {
     "firm": "Motilal Oswal",
     "rating": "BUY",
@@ -564,18 +768,32 @@
     "rating": "BUY",
     "target": 2000,
     "date": "14 Sep 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 2200,
-    "date": "9 Sep 2026"
    }
   ],
   "COHANCE": [],
-  "COLPAL": [],
+  "COLPAL": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 2000,
+    "date": "22 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "HOLD",
+    "target": 1837,
+    "date": "22 Oct 2026"
+   }
+  ],
   "COMFINTE": [],
-  "CONCOR": [],
+  "CONCOR": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 530,
+    "date": "3 Nov 2026"
+   }
+  ],
   "CONCORDBIO": [],
   "CORDELIA": [],
   "COROMANDEL": [],
@@ -591,6 +809,12 @@
   "CREDITACC": [],
   "CRISIL": [],
   "CROMPTON": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 260,
+    "date": "9 Dec 2026"
+   },
    {
     "firm": "Geojit Financial Services",
     "rating": "BUY",
@@ -642,12 +866,76 @@
     "date": "29 Oct 2026"
    }
   ],
-  "CUMMINSIND": [],
+  "CUMMINSIND": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 5236,
+    "date": "3 Dec 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 5600,
+    "date": "16 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 5236,
+    "date": "16 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 5334,
+    "date": "5 Nov 2026"
+   }
+  ],
   "CUPID": [],
-  "CYIENT": [],
-  "DABUR": [],
-  "DALBHARAT": [],
+  "CYIENT": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 1310,
+    "date": "23 Oct 2026"
+   }
+  ],
+  "DABUR": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 450,
+    "date": "11 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 425,
+    "date": "5 Nov 2026"
+   }
+  ],
+  "DALBHARAT": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 1970,
+    "date": "27 Oct 2026"
+   },
+   {
+    "firm": "Choice Institutional Equities",
+    "rating": "BUY",
+    "target": 2180,
+    "date": "26 Oct 2026"
+   }
+  ],
   "DATAPATTNS": [
+   {
+    "firm": "Choice Institutional Equities",
+    "rating": "BUY",
+    "target": 5340,
+    "date": "8 Dec 2026"
+   },
    {
     "firm": "Choice Institutional Equities",
     "rating": "BUY",
@@ -656,12 +944,44 @@
    }
   ],
   "DEEPAKFERT": [],
-  "DEEPAKNTR": [],
+  "DEEPAKNTR": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "SELL",
+    "target": 1300,
+    "date": "31 Oct 2026"
+   }
+  ],
   "DELHIVERY": [],
   "DELTACORP": [],
   "DEVYANI": [],
   "DIVISLAB": [],
-  "DIXON": [],
+  "DIXON": [
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 16400,
+    "date": "6 Dec 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 16400,
+    "date": "2 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 15900,
+    "date": "31 Oct 2026"
+   },
+   {
+    "firm": "Anand Rathi",
+    "rating": "BUY",
+    "target": 18000,
+    "date": "31 Oct 2026"
+   }
+  ],
   "DLF": [
    {
     "firm": "ICICI Securities",
@@ -678,10 +998,48 @@
   ],
   "DMART": [],
   "DOMS": [],
-  "DRREDDY": [],
+  "DRREDDY": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 1350,
+    "date": "26 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1430,
+    "date": "25 Oct 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 1180,
+    "date": "24 Oct 2026"
+   }
+  ],
   "EASEMYTRIP": [],
   "ECLERX": [],
-  "EICHERMOT": [],
+  "EICHERMOT": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 9000,
+    "date": "16 Nov 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 9100,
+    "date": "14 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 8315,
+    "date": "14 Nov 2026"
+   }
+  ],
   "EIDPARRY": [],
   "EIHOTEL": [],
   "ELECON": [],
@@ -706,8 +1064,28 @@
   "EMMVEE": [],
   "EMPOWER": [],
   "ENDURANCE": [],
-  "ENGINERSIN": [],
-  "ENRIN": [],
+  "ENGINERSIN": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 328,
+    "date": "3 Dec 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 328,
+    "date": "31 Oct 2026"
+   }
+  ],
+  "ENRIN": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 3806,
+    "date": "29 Nov 2026"
+   }
+  ],
   "ESCORTS": [
    {
     "firm": "Emkay Global Financial",
@@ -734,17 +1112,35 @@
   ],
   "FACT": [],
   "FCSSOFT": [],
-  "FEDERALBNK": [],
-  "FINCABLES": [],
-  "FIRSTCRY": [],
-  "FIVESTAR": [
+  "FEDERALBNK": [
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 420,
+    "date": "18 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "HOLD",
+    "target": 330,
+    "date": "17 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 400,
+    "date": "17 Oct 2026"
+   },
    {
     "firm": "Motilal Oswal",
     "rating": "BUY",
-    "target": 685,
-    "date": "11 Sep 2026"
+    "target": 385,
+    "date": "16 Oct 2026"
    }
   ],
+  "FINCABLES": [],
+  "FIRSTCRY": [],
+  "FIVESTAR": [],
   "FLUOROCHEM": [
    {
     "firm": "ICICI Securities",
@@ -764,6 +1160,24 @@
    {
     "firm": "ICICI Securities",
     "rating": "BUY",
+    "target": 1200,
+    "date": "9 Dec 2026"
+   },
+   {
+    "firm": "Choice Institutional Equities",
+    "rating": "BUY",
+    "target": 1030,
+    "date": "9 Dec 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 1000,
+    "date": "9 Dec 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
     "target": 1075,
     "date": "8 Nov 2026"
    },
@@ -772,22 +1186,30 @@
     "rating": "BUY",
     "target": 940,
     "date": "7 Nov 2026"
-   },
+   }
+  ],
+  "FRACTAL": [
    {
     "firm": "Prabhudas Lilladher",
     "rating": "BUY",
-    "target": 1050,
-    "date": "7 Sep 2026"
-   },
-   {
-    "firm": "ICICI Securities",
-    "rating": "BUY",
-    "target": 1075,
-    "date": "6 Sep 2026"
+    "target": 1060,
+    "date": "4 Nov 2026"
    }
   ],
-  "FRACTAL": [],
-  "FSL": [],
+  "FSL": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 350,
+    "date": "29 Oct 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "REDUCE",
+    "target": 270,
+    "date": "29 Sep 2026"
+   }
+  ],
   "GABRIEL": [
    {
     "firm": "Motilal Oswal",
@@ -803,6 +1225,12 @@
    }
   ],
   "GAIL": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 250,
+    "date": "7 Dec 2026"
+   },
    {
     "firm": "Motilal Oswal",
     "rating": "BUY",
@@ -850,9 +1278,29 @@
   ],
   "GLAND": [],
   "GLAXO": [],
-  "GLENMARK": [],
+  "GLENMARK": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 3000,
+    "date": "7 Nov 2026"
+   }
+  ],
   "GMDCLTD": [],
-  "GMRAIRPORT": [],
+  "GMRAIRPORT": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "HOLD",
+    "target": 91,
+    "date": "30 Oct 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 120,
+    "date": "29 Oct 2026"
+   }
+  ],
   "GODFRYPHLP": [],
   "GODREJCP": [
    {
@@ -898,12 +1346,6 @@
     "rating": "BUY",
     "target": 3740,
     "date": "16 Nov 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 3800,
-    "date": "11 Sep 2026"
    }
   ],
   "GRAVITA": [],
@@ -911,9 +1353,60 @@
   "GRSE": [],
   "GTLINFRA": [],
   "GVT&D": [],
-  "HAL": [],
-  "HAPPSTMNDS": [],
-  "HAVELLS": [],
+  "HAL": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 5925,
+    "date": "13 Nov 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 5950,
+    "date": "13 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 5943,
+    "date": "13 Nov 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 5900,
+    "date": "12 Nov 2026"
+   }
+  ],
+  "HAPPSTMNDS": [
+   {
+    "firm": "Choice Institutional Equities",
+    "rating": "BUY",
+    "target": 375,
+    "date": "3 Nov 2026"
+   }
+  ],
+  "HAVELLS": [
+   {
+    "firm": "Anand Rathi",
+    "rating": "BUY",
+    "target": 1285,
+    "date": "25 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1500,
+    "date": "23 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "ACCUMULATE",
+    "target": 1212,
+    "date": "23 Oct 2026"
+   }
+  ],
   "HBLENGINE": [],
   "HCLTECH": [
    {
@@ -948,21 +1441,64 @@
     "rating": "BUY",
     "target": 2900,
     "date": "15 Oct 2026"
+   }
+  ],
+  "HDFCBANK": [
+   {
+    "firm": "Anand Rathi",
+    "rating": "BUY",
+    "target": 966,
+    "date": "19 Oct 2026"
    },
    {
-    "firm": "Prabhudas Lilladher",
+    "firm": "ICICI Securities",
     "rating": "BUY",
-    "target": 2850,
-    "date": "9 Sep 2026"
+    "target": 920,
+    "date": "18 Oct 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 1050,
+    "date": "18 Oct 2026"
    },
    {
     "firm": "Motilal Oswal",
     "rating": "BUY",
-    "target": 3200,
-    "date": "8 Sep 2026"
+    "target": 925,
+    "date": "18 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 950,
+    "date": "18 Oct 2026"
+   },
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 1225,
+    "date": "5 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 920,
+    "date": "4 Oct 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 925,
+    "date": "4 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 950,
+    "date": "2 Oct 2026"
    }
   ],
-  "HDFCBANK": [],
   "HDFCLIFE": [
    {
     "firm": "Prabhudas Lilladher",
@@ -998,7 +1534,14 @@
     "date": "29 Oct 2026"
    }
   ],
-  "HEXT": [],
+  "HEXT": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "HOLD",
+    "target": 550,
+    "date": "30 Oct 2026"
+   }
+  ],
   "HFCL": [],
   "HINDALCO": [],
   "HINDCOPPER": [
@@ -1009,7 +1552,20 @@
     "date": "13 Nov 2026"
    }
   ],
-  "HINDPETRO": [],
+  "HINDPETRO": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 335,
+    "date": "25 Oct 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "HOLD",
+    "target": 342,
+    "date": "23 Oct 2026"
+   }
+  ],
   "HINDUNILVR": [],
   "HINDZINC": [
    {
@@ -1025,12 +1581,45 @@
     "date": "19 Oct 2026"
    }
   ],
-  "HOMEFIRST": [],
+  "HOMEFIRST": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 1200,
+    "date": "4 Dec 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 1400,
+    "date": "30 Oct 2026"
+   },
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 1450,
+    "date": "29 Oct 2026"
+   }
+  ],
   "HONASA": [],
   "HONAUT": [],
-  "HSCL": [],
+  "HSCL": [
+   {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 780,
+    "date": "16 Nov 2026"
+   }
+  ],
   "HUDCO": [],
-  "HYUNDAI": [],
+  "HYUNDAI": [
+   {
+    "firm": "Emkay Global Financial",
+    "rating": "BUY",
+    "target": 2300,
+    "date": "29 Oct 2026"
+   }
+  ],
   "ICICIAMC": [
    {
     "firm": "Emkay Global Financial",
@@ -1065,7 +1654,20 @@
     "date": "18 Oct 2026"
    }
   ],
-  "ICICIGI": [],
+  "ICICIGI": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 2000,
+    "date": "15 Oct 2026"
+   },
+   {
+    "firm": "Motilal Oswal",
+    "rating": "NEUTRAL",
+    "target": 1700,
+    "date": "29 Sep 2026"
+   }
+  ],
   "ICICIPRULI": [
    {
     "firm": "ICICI Securities",
@@ -1108,10 +1710,30 @@
     "date": "22 Sep 2026"
    }
   ],
-  "IEX": [],
+  "IEX": [
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "HOLD",
+    "target": 112,
+    "date": "30 Oct 2026"
+   }
+  ],
   "IFCI": [],
   "IGIL": [],
-  "IGL": [],
+  "IGL": [
+   {
+    "firm": "ICICI Securities",
+    "rating": "BUY",
+    "target": 190,
+    "date": "3 Nov 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
+    "rating": "BUY",
+    "target": 161,
+    "date": "3 Nov 2026"
+   }
+  ],
   "IIFL": [
    {
     "firm": "Motilal Oswal",
@@ -1269,14 +1891,7 @@
    }
   ],
   "J&KBANK": [],
-  "JAINREC": [
-   {
-    "firm": "ICICI Securities",
-    "rating": "BUY",
-    "target": 350,
-    "date": "8 Sep 2026"
-   }
-  ],
+  "JAINREC": [],
   "JBCHEPHARM": [],
   "JBMA": [],
   "JINDALSAW": [],
@@ -1572,14 +2187,7 @@
     "date": "11 Nov 2026"
    }
   ],
-  "LENSKART": [
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 800,
-    "date": "9 Sep 2026"
-   }
-  ],
+  "LENSKART": [],
   "LGEINDIA": [
    {
     "firm": "ICICI Securities",
@@ -1765,6 +2373,12 @@
   "MARUTI": [],
   "MAXHEALTH": [
    {
+    "firm": "Motilal Oswal",
+    "rating": "BUY",
+    "target": 1350,
+    "date": "9 Dec 2026"
+   },
+   {
     "firm": "ICICI Securities",
     "rating": "BUY",
     "target": 1300,
@@ -1791,14 +2405,7 @@
   ],
   "MAZDOCK": [],
   "MCLOUD": [],
-  "MCX": [
-   {
-    "firm": "Motilal Oswal",
-    "rating": "NEUTRAL",
-    "target": 3500,
-    "date": "11 Sep 2026"
-   }
-  ],
+  "MCX": [],
   "MEDANTA": [
    {
     "firm": "Anand Rathi",
@@ -1855,12 +2462,6 @@
     "rating": "BUY",
     "target": 205,
     "date": "5 Nov 2026"
-   },
-   {
-    "firm": "Emkay Global Financial",
-    "rating": "BUY",
-    "target": 190,
-    "date": "10 Sep 2026"
    }
   ],
   "MOTILALOFS": [
@@ -2031,12 +2632,6 @@
     "rating": "BUY",
     "target": 421,
     "date": "1 Nov 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "NEUTRAL",
-    "target": 378,
-    "date": "6 Sep 2026"
    }
   ],
   "NTPCGREEN": [],
@@ -2100,14 +2695,7 @@
   ],
   "OLAELEC": [],
   "OLECTRA": [],
-  "ONESOURCE": [
-   {
-    "firm": "ICICI Securities",
-    "rating": "BUY",
-    "target": 2400,
-    "date": "6 Sep 2026"
-   }
-  ],
+  "ONESOURCE": [],
   "ONGC": [
    {
     "firm": "Motilal Oswal",
@@ -2147,12 +2735,6 @@
     "rating": "BUY",
     "target": 360,
     "date": "3 Nov 2026"
-   },
-   {
-    "firm": "Prabhudas Lilladher",
-    "rating": "BUY",
-    "target": 391,
-    "date": "8 Sep 2026"
    }
   ],
   "PERSISTENT": [
@@ -2202,14 +2784,7 @@
    }
   ],
   "PFC": [],
-  "PFOCUS": [
-   {
-    "firm": "ICICI Securities",
-    "rating": "BUY",
-    "target": 375,
-    "date": "6 Sep 2026"
-   }
-  ],
+  "PFOCUS": [],
   "PGEL": [],
   "PHOENIXLTD": [
    {
@@ -2839,6 +3414,12 @@
   "TECHM": [
    {
     "firm": "Prabhudas Lilladher",
+    "rating": "HOLD",
+    "target": 955,
+    "date": "8 Dec 2026"
+   },
+   {
+    "firm": "Prabhudas Lilladher",
     "rating": "BUY",
     "target": 1910,
     "date": "16 Oct 2026"
@@ -2880,12 +3461,6 @@
     "rating": "ACCUMULATE",
     "target": 5330,
     "date": "5 Nov 2026"
-   },
-   {
-    "firm": "Motilal Oswal",
-    "rating": "BUY",
-    "target": 6000,
-    "date": "10 Sep 2026"
    }
   ],
   "TMCV": [
@@ -3114,7 +3689,14 @@
     "date": "14 Oct 2026"
    }
   ],
-  "WEBELSOLAR": [],
+  "WEBELSOLAR": [
+   {
+    "firm": "Angel One",
+    "rating": "BUY",
+    "target": 88,
+    "date": "7 Dec 2026"
+   }
+  ],
   "WELCORP": [],
   "WELSPUNLIV": [
    {
